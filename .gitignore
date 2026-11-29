@@ -33,4 +33,6 @@ __pycache__/
 
 # Generated plots and archives
 Failed_Subject_PSD_Plots/
-Failed_Subject_PSD_Plots.zip
+Failed_Subject_PSD_Plots.zip/compile/figures/
+**/figures/
+/microstateAnalysisOLD/
