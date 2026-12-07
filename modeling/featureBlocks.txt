@@ -1,0 +1,17 @@
+SPECTRAL SLOWING
+ThetaAlpha_Ratio
+Global_Rel_Theta
+Post_PeakFreq
+dominant_cf_5_13
+
+FUNCTIONAL CONNECTIVITY
+Global_Beta_PLI
+Theta_Bilateral_Frontal_Global_PLI
+theta_asymmetry_idx
+
+MICROSTATE DYNAMICS
+Microstate_C_Occurrence_per_sec
+Microstate_A_Occurrence_per_sec
+Microstate_C_Duration_sec
+Microstate_TP_D_to_A
+Microstate_TP_A_to_C

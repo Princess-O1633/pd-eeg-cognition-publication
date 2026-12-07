@@ -36,3 +36,11 @@ Failed_Subject_PSD_Plots/
 Failed_Subject_PSD_Plots.zip/compile/figures/
 **/figures/
 /microstateAnalysisOLD/
+/rEEG/
+*.csv
+*.png
+*.json
+*.zip
+/microstateAnalysisV2/results/
+/modeling/incremental_block_results/
+/modeling/primary_forced_three_block_results/
